@@ -12,7 +12,7 @@ nav:
     - PV Logger: pv_log.md
     - EE pre SŠ:
         - Úvod a elektrické veličiny: EE_veliciny.md
-        - Základné zákony: Elektrostatika.md
+        - Zákony elektrotechniky: EE_zakony.md
         - Matematika elektrodynamiky: Matematika.md
         - Indučnosť a kapacita : Reaktancia.md
         - Rezonančný obovd: LC_obvod.md
